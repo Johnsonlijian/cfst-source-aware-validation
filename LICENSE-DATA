@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Lijian Ren
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+Summary: You are free to share and adapt the processed datasets, generated tables,
+and figure exports bundled in this repository, provided you give appropriate
+credit, indicate if changes were made, and do not suggest endorsement.
+
+Note: This license applies to author-generated processed research artifacts in
+`data/processed/`, `results/tables/`, `results/figures/`, `results/bootstrap/`,
+and related documentation. It does not grant rights to redistribute raw
+third-party source files where redistribution is restricted by the original
+sources or their licenses.

@@ -1,0 +1,45 @@
+models:
+  required:
+    - name: hist_gradient_boosting
+      package: sklearn
+      reason: "Available without xgboost; tree boosting baseline."
+    - name: random_forest
+      package: sklearn
+      reason: "Nonlinear ensemble robustness check."
+    - name: ridge_or_elasticnet
+      package: sklearn
+      reason: "Simple linear baseline."
+    - name: design_codes
+      package: local
+      reason: "Engineering baseline, not trained ML."
+  optional:
+    - name: xgboost
+      package: xgboost
+      reason: "Use only if installed or added to environment."
+
+validation_protocols:
+  - random_kfold
+  - source_grouped_kfold
+  - leave_one_source_out
+  - leave_one_campaign_or_paper_out_if_metadata_available
+
+uncertainty:
+  residual_metrics:
+    - log_ratio_error
+    - prediction_ratio
+    - overprediction_probability
+  distributions:
+    - empirical
+    - bootstrap
+    - lognormal
+    - normal_on_log_ratio
+
+engineering_propagation:
+  allowed:
+    - screening_level_safety_factor
+    - component_level_exceedance_probability
+    - fragility_style_curve_with_limitations
+  forbidden:
+    - full_pbee
+    - ida_based_collapse_fragility
+    - system_level_seismic_risk

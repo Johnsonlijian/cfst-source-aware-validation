@@ -1,0 +1,7 @@
+{
+  "tables": [
+    "results\\tables\\Table1_dataset_summary_v1.csv",
+    "results\\tables\\Table2_validation_metrics_v1.csv",
+    "results\\tables\\Table3_screening_safety_factors_v1.csv"
+  ]
+}

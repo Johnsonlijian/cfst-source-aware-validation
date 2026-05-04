@@ -1,0 +1,29 @@
+{
+  "source_interim_file": "data\\interim\\available_sources_basic_filtered_v0.csv",
+  "rows_interim_basic_filtered": 4130,
+  "rows_after_geometry_and_quality_filters": 4117,
+  "rows_removed_as_exact_duplicates": 757,
+  "rows_clean_v1_all_compression": 3360,
+  "rows_clean_v1_axial_main": 2715,
+  "all_by_source": {
+    "mendeley_thai_2021": 1796,
+    "denavit_composite_column_database": 1564
+  },
+  "axial_by_source": {
+    "mendeley_thai_2021": 1796,
+    "denavit_composite_column_database": 919
+  },
+  "all_by_section": {
+    "circular": 1837,
+    "rectangular": 1523
+  },
+  "axial_by_section": {
+    "circular": 1515,
+    "rectangular": 1200
+  },
+  "reference_groups_all": 185,
+  "reference_groups_axial": 166,
+  "dryad_status": "not included; automated access recovered metadata only, not the true XLS workbook",
+  "main_analysis_dataset": "data\\processed\\cfst_axial_capacity_main_v1.csv",
+  "sensitivity_dataset": "data\\processed\\cfst_capacity_clean_v1.csv"
+}

@@ -1,0 +1,38 @@
+sources:
+  mendeley_thai_2021:
+    role: primary_cfstdatabase
+    url: "https://data.mendeley.com/datasets/j3f5cx9yjh/1"
+    expected_records_documented: 3208
+    local_raw_dir: "data/raw/mendeley_thai_2021"
+    citation: "Thai H-T et al. Concrete-filled steel tubular columns: Test database, design and calibration. Journal of Constructional Steel Research, 2021."
+    notes: "Manual download may be needed if API download is blocked."
+  dryad_rong_2023:
+    role: rectangular_dumbbell_cfst
+    doi: "10.5061/dryad.905qfttrx"
+    url: "https://doi.org/10.5061/dryad.905qfttrx"
+    expected_records_documented: 774
+    local_raw_dir: "data/raw/dryad_rong_2023"
+    citation: "Rong et al. Bearing capacity of rectangular CFST and dumbbell shaped CFST. Dryad Dataset."
+    notes: "Old Paper A documents mention repair increasing usable Dryad records."
+  denavit_composite_column_database:
+    role: composite_column_database
+    url: "https://github.com/denavit/Composite-Column-Database"
+    expected_records_documented: 257
+    local_raw_dir: "data/raw/denavit_composite_column_database"
+    citation: "Denavit, M.D. Steel-Concrete Composite Column Database."
+    notes: "Imperial-to-metric conversion may be required."
+
+old_documented_outputs:
+  combined_data_clean:
+    path: "data/processed/combined_data_clean.csv"
+    records: 2515
+  code_comparable_subset:
+    path: "data/processed/code_comparable_subset.csv"
+    records: 1643
+
+paper_b_boundary:
+  centerline: "validation protocol -> residual uncertainty -> screening-level reliability consequence"
+  forbidden_centerlines:
+    - "new best CFST axial capacity predictor"
+    - "OpenSees/IDA dynamic fragility"
+    - "RC ductility or PEER hysteresis"

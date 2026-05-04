@@ -1,0 +1,130 @@
+{
+  "bootstrap_replicates": 1000,
+  "focus_models": [
+    "hist_gradient_boosting_log",
+    "random_forest_log",
+    "ridge_log"
+  ],
+  "output_tables": "results\\tables\\bootstrap_parametric_safety_factors_v1.csv",
+  "output_histgb_replicates": "results\\bootstrap\\histgb_gamma_bootstrap_1000.csv",
+  "bootstrap_summary_histgb": "results\\bootstrap\\bootstrap_summary.csv",
+  "hist_gradient_boosting_rows": [
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "leave_one_source_out",
+      "target_unsafe_probability": 0.1,
+      "empirical_gamma": 1.2169033909545544,
+      "normal_approx_gamma": 1.2833133572669075,
+      "bootstrap_mean_gamma": 1.2169175909024803,
+      "bootstrap_ci05_gamma": 1.2019826628185735,
+      "bootstrap_ci95_gamma": 1.2323097384401893,
+      "n": 2715,
+      "mean_log_error": 0.0015234830000869157,
+      "sigma_log_error": 0.19345441682555084
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "leave_one_source_out",
+      "target_unsafe_probability": 0.05,
+      "empirical_gamma": 1.3179529233534635,
+      "normal_approx_gamma": 1.3767527989423718,
+      "bootstrap_mean_gamma": 1.3147136567856474,
+      "bootstrap_ci05_gamma": 1.2968218686647892,
+      "bootstrap_ci95_gamma": 1.335763776727601,
+      "n": 2715,
+      "mean_log_error": 0.0015234830000869157,
+      "sigma_log_error": 0.19345441682555084
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "leave_one_source_out",
+      "target_unsafe_probability": 0.01,
+      "empirical_gamma": 1.6076162417736168,
+      "normal_approx_gamma": 1.5707697004780499,
+      "bootstrap_mean_gamma": 1.6188593544814909,
+      "bootstrap_ci05_gamma": 1.5473754951832082,
+      "bootstrap_ci95_gamma": 1.7149978145515805,
+      "n": 2715,
+      "mean_log_error": 0.0015234830000869157,
+      "sigma_log_error": 0.19345441682555084
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "random_kfold",
+      "target_unsafe_probability": 0.1,
+      "empirical_gamma": 1.1101232297698516,
+      "normal_approx_gamma": 1.144398349735188,
+      "bootstrap_mean_gamma": 1.1106692590308536,
+      "bootstrap_ci05_gamma": 1.1042247365358426,
+      "bootstrap_ci95_gamma": 1.1167513969567469,
+      "n": 2715,
+      "mean_log_error": -3.153628611754992e-05,
+      "sigma_log_error": 0.10527128214821532
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "random_kfold",
+      "target_unsafe_probability": 0.05,
+      "empirical_gamma": 1.1718275688515576,
+      "normal_approx_gamma": 1.1890139069351369,
+      "bootstrap_mean_gamma": 1.1704890063837166,
+      "bootstrap_ci05_gamma": 1.1563950949465338,
+      "bootstrap_ci95_gamma": 1.17857234701815,
+      "n": 2715,
+      "mean_log_error": -3.153628611754992e-05,
+      "sigma_log_error": 0.10527128214821532
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "random_kfold",
+      "target_unsafe_probability": 0.01,
+      "empirical_gamma": 1.3822356939384788,
+      "normal_approx_gamma": 1.2774502347319843,
+      "bootstrap_mean_gamma": 1.3766561152477066,
+      "bootstrap_ci05_gamma": 1.3205776953808805,
+      "bootstrap_ci95_gamma": 1.42798763885069,
+      "n": 2715,
+      "mean_log_error": -3.153628611754992e-05,
+      "sigma_log_error": 0.10527128214821532
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "reference_group_kfold",
+      "target_unsafe_probability": 0.1,
+      "empirical_gamma": 1.2196993944081849,
+      "normal_approx_gamma": 1.2938915395635506,
+      "bootstrap_mean_gamma": 1.2187321212277547,
+      "bootstrap_ci05_gamma": 1.2069906281251397,
+      "bootstrap_ci95_gamma": 1.2297313325617014,
+      "n": 2715,
+      "mean_log_error": 0.007229771525500661,
+      "sigma_log_error": 0.19540735606436357
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "reference_group_kfold",
+      "target_unsafe_probability": 0.05,
+      "empirical_gamma": 1.318355055461846,
+      "normal_approx_gamma": 1.3890864069725608,
+      "bootstrap_mean_gamma": 1.320412143245847,
+      "bootstrap_ci05_gamma": 1.3024054821382995,
+      "bootstrap_ci95_gamma": 1.341673388575295,
+      "n": 2715,
+      "mean_log_error": 0.007229771525500661,
+      "sigma_log_error": 0.19540735606436357
+    },
+    {
+      "model": "hist_gradient_boosting_log",
+      "protocol": "reference_group_kfold",
+      "target_unsafe_probability": 0.01,
+      "empirical_gamma": 1.7469143855729201,
+      "normal_approx_gamma": 1.5869521008311342,
+      "bootstrap_mean_gamma": 1.7516993503271128,
+      "bootstrap_ci05_gamma": 1.7211171548681894,
+      "bootstrap_ci95_gamma": 1.8075737938930754,
+      "n": 2715,
+      "mean_log_error": 0.007229771525500661,
+      "sigma_log_error": 0.19540735606436357
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "figures": [
+    "results\\figures\\fig1_data_workflow.png",
+    "results\\figures\\fig1_data_workflow.pdf",
+    "results\\figures\\fig2_pca_source_domain.png",
+    "results\\figures\\fig2_pca_source_domain.pdf",
+    "results\\figures\\fig3_validation_matrix.png",
+    "results\\figures\\fig3_validation_matrix.pdf",
+    "results\\figures\\fig4_histgb_residual_distributions.png",
+    "results\\figures\\fig4_histgb_residual_distributions.pdf",
+    "results\\figures\\fig5_screening_exceedance_curve.png",
+    "results\\figures\\fig5_screening_exceedance_curve.pdf",
+    "results\\figures\\fig6_sigma_inflation.png",
+    "results\\figures\\fig6_sigma_inflation.pdf"
+  ],
+  "focus_model_for_uncertainty_figures": "hist_gradient_boosting_log"
+}
