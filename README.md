@@ -3,9 +3,23 @@
 **Public repository:** https://github.com/Johnsonlijian/cfst-source-aware-validation  
 **Short description:** Reproducible source-aware validation benchmark for machine-learning axial-capacity models of concrete-filled steel tubular columns.
 
-## One-paragraph summary
+## Version and publication
 
-This repository publishes a frozen, reproducible benchmark for comparing **random K-fold**,
+This repository contains the **May 2026 baseline** archived as
+[Zenodo v1.0.0 (10.5281/zenodo.20019126)](https://doi.org/10.5281/zenodo.20019126).
+For the peer-reviewed analysis and final results, see the
+[published article (10.1007/s13296-026-01112-4)](https://doi.org/10.1007/s13296-026-01112-4)
+and Springer's [Online Resource 2 workbook](https://static-content.springer.com/esm/art%3A10.1007%2Fs13296-026-01112-4/MediaObjects/13296_2026_1112_MOESM2_ESM.xlsx).
+The stored May baseline HistGB 5% screening factor for LOSO is **1.318**.
+The article reports **1.331** for its standard LOSO analysis.
+
+The originally posted workbook's S02 worksheet contained earlier reference-group K-fold
+assignments. In the standard LOSO analysis, each fold holds out one entire parent
+database and retains the 28 reference groups shared by the two databases.
+
+## Baseline benchmark
+
+The May snapshot contains a frozen benchmark for comparing **random K-fold**,
 **reference-group K-fold**, and **leave-one-source-out (LOSO)** validation when calibrating and
 auditing machine-learning models for **concentric axial capacity** of **concrete-filled steel tubular
 (CFST)** columns. The package contains harmonized labels, deterministic split tables, validation
@@ -47,7 +61,7 @@ python scripts/00_check_environment.py
 
 or `pip install -r requirements.txt` inside a virtual environment.
 
-## How to reproduce the results
+## Run the May baseline workflow
 
 ```bash
 python scripts/03_make_validation_splits.py
@@ -65,7 +79,7 @@ Headless matplotlib tip (Windows PowerShell):
 
 Full detail: `REPRODUCIBILITY.md`.
 
-## Key results you should recover (HistGB headline)
+## Stored May baseline results (HistGB)
 
 - **RMSE (log space)** ≈ **0.105 / 0.196 / 0.193** for random K-fold / reference-group K-fold / LOSO.
 - **Residual σ inflation** vs random K-fold ≈ **1.84–1.86** for both source-aware protocols.
@@ -76,11 +90,10 @@ Exact CSV fields live in `results/tables/validation_metrics_v1.csv` and
 
 ## Citation
 
-Please cite **this software archive** (GitHub + Zenodo DOI) and the **primary databases** you relied on
-when rebuilding rows from raw sources. After Zenodo issues a DOI, add it to `CITATION.cff` (see
-`ZENODO_RELEASE_STEPS.md`). GitHub also reads `CITATION.cff` for its citation prompt.
-
-Pastable manuscript wording (pre- and post-DOI): `PAPER_DATA_AVAILABILITY.md`.
+Cite [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.20019126) when using the May benchmark.
+Cite the [published article](https://doi.org/10.1007/s13296-026-01112-4) when referring to the
+peer-reviewed analyses and final results. Cite the primary databases when reconstructing
+rows from raw sources.
 
 ## License
 
