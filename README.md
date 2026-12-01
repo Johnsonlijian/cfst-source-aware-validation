@@ -14,8 +14,13 @@ The stored May baseline HistGB 5% screening factor for LOSO is **1.318**.
 The article reports **1.331** for its standard LOSO analysis.
 
 The originally posted workbook's S02 worksheet contained earlier reference-group K-fold
-assignments. In the standard LOSO analysis, each fold holds out one entire parent
-database and retains the 28 reference groups shared by the two databases.
+assignments. This CSV gives the train and test membership for all five folds used in the
+published reference-group analysis. The zero-based `row_index` follows the row order in
+`data/processed/cfst_axial_main_2715.csv`.
+[Download the published S02 fold assignments (CSV)](https://raw.githubusercontent.com/Johnsonlijian/cfst-source-aware-validation/main/data/splits/S02_group_kfold_published.csv).
+
+In the standard LOSO analysis, each fold holds out one entire parent database and
+retains the 28 reference groups shared by the two databases.
 
 ## Baseline benchmark
 
